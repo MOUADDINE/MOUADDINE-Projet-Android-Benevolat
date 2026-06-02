@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">benevolat</string>
+
+    <string name="facebook_app_id">1012630611714940</string>
+    <string name="facebook_client_token">c27cc07d051d426f952555016cc0c3e5</string>
+
+    <string name="fb_login_protocol_scheme">fb1012630611714940</string>
+</resources>

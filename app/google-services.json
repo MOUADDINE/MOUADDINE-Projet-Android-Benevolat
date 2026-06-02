@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "290085311876",
+    "project_id": "benevolat-32fd3",
+    "storage_bucket": "benevolat-32fd3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290085311876:android:620679ea2bc025d34639d1",
+        "android_client_info": {
+          "package_name": "com.example.benevolat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9BfDSGMbmke6fRMrb3sRkqtrwSAgWzSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
